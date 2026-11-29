@@ -46,14 +46,14 @@ Content prepared by Marwan Bawwab and Yahya Mir Alam; data processing and public
 ```python
 from datasets import load_dataset
 
-verbs = load_dataset("m-bakni/arabic-morphology", split="train")  # $verbs rows
+verbs = load_dataset("mbakni/arabic-morphology", split="train")  # $verbs rows
 
 form_x = verbs.filter(lambda v: v["form"] == "X")  # استفعل
 transitive = verbs.filter(lambda v: v["transitivity"] == "transitive")
 
 # One of the four tables as published, one row per root:
 tri_bare = load_dataset(
-    "m-bakni/arabic-morphology", "triliteral_bare", split="train"
+    "mbakni/arabic-morphology", "triliteral_bare", split="train"
 )  # $triliteral_bare_roots rows
 ```
 
@@ -62,7 +62,7 @@ Or straight from Parquet, with pandas, polars or DuckDB:
 ```python
 import pandas as pd
 
-verbs = pd.read_parquet("hf://datasets/m-bakni/arabic-morphology/data/verbs.parquet")
+verbs = pd.read_parquet("hf://datasets/mbakni/arabic-morphology/data/verbs.parquet")
 ```
 
 ## Data
@@ -119,7 +119,7 @@ The canonical data is in [M-Bakni/arabic-morphology](https://github.com/M-Bakni/
   year      = {2025},
   publisher = {GitHub},
   url       = {https://github.com/M-Bakni/arabic-morphology},
-  note      = {Dataset: \url{https://huggingface.co/datasets/m-bakni/arabic-morphology}}
+  note      = {Dataset: \url{https://huggingface.co/datasets/mbakni/arabic-morphology}}
 }
 ```
 

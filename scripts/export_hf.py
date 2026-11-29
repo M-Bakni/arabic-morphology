@@ -7,7 +7,7 @@
 # ///
 """Export the verb tables as a Hugging Face dataset, and optionally push it.
 
-    uv run scripts/export_hf.py [--push] [--repo m-bakni/arabic-morphology]
+    uv run scripts/export_hf.py [--push] [--repo mbakni/arabic-morphology]
         [--message "..."]
 
 Writes to hf/ (gitignored) at the repo root:
@@ -48,7 +48,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = REPO_ROOT / "hf"
 CARD_TEMPLATE = Path(__file__).with_name("hf_dataset_card.md")
 SITE_VERBS = REPO_ROOT / "site" / "verbs.json"
-DEFAULT_REPO = "m-bakni/arabic-morphology"
+DEFAULT_REPO = "mbakni/arabic-morphology"
 GITHUB_REPO = "M-Bakni/arabic-morphology"
 
 ROOT_COLUMN = "الجذر"

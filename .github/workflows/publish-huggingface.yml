@@ -1,6 +1,6 @@
 name: Publish to Hugging Face
 
-# Mirrors the verb tables to https://huggingface.co/datasets/m-bakni/arabic-morphology
+# Mirrors the verb tables to https://huggingface.co/datasets/mbakni/arabic-morphology
 # as Parquet (see scripts/export_hf.py) whenever they change on main.
 # Needs the HF_TOKEN secret: a fine-grained Hugging Face token with write
 # access to that one dataset. workflow_dispatch is for republishing by hand,
